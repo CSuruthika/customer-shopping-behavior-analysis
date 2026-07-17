@@ -2,14 +2,13 @@
 
 ## 📌 Overview
 
-This project demonstrates an end-to-end data analytics workflow by analyzing customer shopping behavior. The process includes data cleaning, exploratory data analysis (EDA), SQL-based business analysis, and interactive dashboard creation using Power BI to generate actionable business insights.
+A customer shopping behavior analysis project built with Python, PostgreSQL and Power BI. It transforms raw retail data into meaningful business insights through data preprocessing, SQL queries, and interactive dashboard visualizations.
 
 ---
 
 ## 📂 Dataset
 
 - **Dataset:** Customer Shopping Behavior Dataset
-- **Source:** Kaggle
 - **Records:** 3,900+
 - **Features:** Customer demographics, purchase details, subscription status, payment methods, shipping type, review ratings, seasonal purchases, and more.
 
@@ -22,7 +21,6 @@ This project demonstrates an end-to-end data analytics workflow by analyzing cus
 - **SQL** (PostgreSQL / MySQL / SQL Server)
 - **Power BI**
 - **Gamma** (Presentation)
-- **Git & GitHub**
 
 ---
 
@@ -68,7 +66,7 @@ This project demonstrates an end-to-end data analytics workflow by analyzing cus
 2. Install the required Python libraries.
 3. Open the Jupyter Notebook.
 4. Load the dataset and execute the notebook.
-5. Import the processed data into PostgreSQL/MySQL/SQL Server.
+5. Import the processed data into PostgreSQL.
 6. Run the SQL queries.
 7. Open the Power BI (.pbix) file to explore the dashboard.
 
